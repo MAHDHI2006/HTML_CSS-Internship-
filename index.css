@@ -1,0 +1,14 @@
+*{
+    margin: 100;
+    background-color: dimgrey;
+    li{
+        background-color: blue;
+        color: aliceblue;
+    }
+    h1,h2,h3{
+        display: inline;
+    }
+}
+h3{
+    background-color: rgb(80, 211, 29);
+}
